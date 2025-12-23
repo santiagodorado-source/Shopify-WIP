@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "about_menu": {
+          "type": "custom_menu",
+          "settings": {
+            "heading": "ABOUT",
+            "menu_html": "<li><a href=\"/pages/about-us\" class=\"link link--text list-menu__item list-menu__item--link\">About Us</a></li><li><a href=\"/pages/story\" class=\"link link--text list-menu__item list-menu__item--link\">The Story Behind</a></li><li><a href=\"/pages/faq\" class=\"link link--text list-menu__item list-menu__item--link\">Preguntas Frecuentes</a></li><li><a href=\"/pages/delivery-and-return-policy\" class=\"link link--text list-menu__item list-menu__item--link\">Cambios Y Devoluciones</a></li><li><a href=\"/pages/shipping\" class=\"link link--text list-menu__item list-menu__item--link\">Envíos Internacionales</a></li><li><a href=\"/pages/contact\" class=\"link link--text list-menu__item list-menu__item--link\">Ayuda y Contáctos</a></li>",
+            "show_social": false
+          }
+        },
+        "shop_menu": {
+          "type": "custom_menu",
+          "settings": {
+            "heading": "SHOP",
+            "menu_html": "<li><a href=\"/collections/all\" class=\"link link--text list-menu__item list-menu__item--link\">Shop By Product</a></li><li><a href=\"/collections\" class=\"link link--text list-menu__item list-menu__item--link\">Shop by Collection</a></li><li><a href=\"/collections/all\" class=\"link link--text list-menu__item list-menu__item--link\">All Products</a></li><li><a href=\"/collections/sale\" class=\"link link--text list-menu__item list-menu__item--link\">Sale</a></li>",
+            "show_social": true
+          }
+        },
+        "newsletter": {
+          "type": "text",
+          "settings": {
+            "heading": "NEWSLETTER",
+            "subtext": "<p>Let's keep in touch!<br\/><br\/>Suscribe to our newsletter and receive 10% in your first purchase.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "about_menu",
+        "shop_menu",
+        "newsletter"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "newsletter_enable": true,
+        "newsletter_heading": "",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "payment_enable": true,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

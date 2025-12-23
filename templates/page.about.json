@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "about_section": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "ABOUT US",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ágata María is more than just a fashion brand; it is the union of ancestral craftsmanship and contemporary luxury. Each piece is a statement of elegance, a tribute to artisanal mastery, and a fusion of tradition and avant-garde design.</p><p>Since its inception, the brand has embodied a clear vision: to create exclusive garments that tell stories, convey identity, and elevate the artistry of indigenous textiles through sophisticated designs. Each collection is the result of a meticulous process in which we collaborate with indigenous communities, who provide us with their handcrafted fabrics, expertly applied to our pieces to give them a unique and unrepeatable character.</p><p>Ágata Maria is for those who seek more than just fashion; it is for those who appreciate handmade details, exclusivity, and the feeling of wearing a true work of art. Our essence is defined in three words: elegance, luxury, and modernity.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "image": "",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_second",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "scheme-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "mision_vision": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "MISION/VISION",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ágata Maria is for those who seek more than just fashion; it is for those who appreciate handmade details, exclusivity, and the feeling of wearing a true work of art. Our essence is defined in three words: elegance, luxury, and modernity.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "director_purpose": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_director": {
+          "type": "heading",
+          "settings": {
+            "heading": "CREATIVE DIRECTOR",
+            "heading_size": "h2"
+          }
+        },
+        "caption_director": {
+          "type": "caption",
+          "settings": {
+            "caption": "MARIA CAMILA PASCUAS",
+            "text_style": "uppercase",
+            "text_size": "medium"
+          }
+        },
+        "combined_content": {
+          "type": "text",
+          "settings": {
+            "text": "<p>María Camila Pascuas is the founder of Ágata Maria, a brand that was born in 2020 as her graduation project at Universidad Javeriana de Cali. Amidst the pandemic, she transformed an academic assignment into an innovative fashion proposal that quickly gained recognition and awards for its business model and social impact.</p><p>From the very beginning, she saw Ágata Maria’s potential as an international brand, capable of blending luxury, tradition, and art into unique pieces. She has not walked this journey alone; she has built the brand alongside her mother, Carolina Álvarez, with the unwavering support of her father, Mauricio Pascuas. Today, her sister, Maria Juliana Pascuas, is also part of the project, further strengthening the family legacy behind the brand.</p><h2>PURPOSE</h2><p>Her vision and dedication have turned this project into her life’s purpose, striving for excellence, sophistication, and an artisanal approach that honors the identity and craftsmanship of indigenous communities. Today, María Camila continues to drive Ágata Maria forward with the same passion with which she started, constantly seeking to innovate and elevate the brand to new heights without losing its essence.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_director",
+        "caption_director",
+        "combined_content"
+      ],
+      "settings": {
+        "image": "",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "right",
+        "content_layout": "no-overlap",
+        "color_scheme": "scheme-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "about_section",
+    "mision_vision",
+    "director_purpose"
+  ]
+}

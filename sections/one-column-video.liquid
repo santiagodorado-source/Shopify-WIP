@@ -1,0 +1,60 @@
+<!-- video-and-image.liquid -->
+{{ 'video-section.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .video-image-section {
+    display: flex;
+    flex-flow: row wrap;
+    padding: 0
+  }
+  .single-video-section {
+    padding: 36px 0;
+  }
+  .video-image-section .video-column {
+    flex: 1 1;
+    overflow: hidden;
+    height: 800px;
+    position: relative;
+  }
+  .single-video-section .video-column {
+    height: 100%;
+  }
+  .video-column video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .video-wrapper {
+    height: 100%;
+  }
+{%- endstyle -%}
+
+<section class="video-image-section single-video-section">
+  <!-- Video Column -->
+  <div class="video-column">
+    {%- if section.settings.video -%}
+        <div class="video-wrapper">
+          {{ section.settings.video | video_tag: autoplay: true, loop: true, controls: false, muted: true }}
+        </div>
+      {%- else -%}
+        <div class="image-placeholder">Upload a video</div>
+      {%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Single Video",
+  "settings": [
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Video File"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Single Video"
+    }
+  ]
+}
+{% endschema %}

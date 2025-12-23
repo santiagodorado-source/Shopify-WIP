@@ -1,0 +1,130 @@
+<!-- video-and-image.liquid -->
+{{ 'video-section.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .image-column img {
+    max-width: 100%;
+    height: auto;
+    object-fit: {{ section.settings.image_behavior }};
+  }  
+  .video-image-section {
+    display: flex;
+    flex-flow: row wrap;
+  }
+  .video-image-section .video-column, .video-image-section .image-column {
+    flex: 1 1;
+    overflow: hidden;
+    height: 800px;
+    position: relative;
+  }
+  .video-column video, .image-column img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+  }
+  .video-wrapper {
+    height: 100%;
+  }
+{%- endstyle -%}
+
+<section class="video-image-section">
+  <!-- Video Column -->
+  <div class="video-column">
+    {%- if section.settings.video -%}
+        <div class="video-wrapper">
+          {{ section.settings.video | video_tag: autoplay: true, loop: true, controls: false, muted: true }}
+        </div>
+      {%- else -%}
+        <div class="image-placeholder">Upload a video</div>
+      {%- endif -%}
+  </div>
+
+  <!-- Image Column -->
+  <div class="image-column">
+    {%- if section.settings.image != blank -%}
+      {{
+        section.settings.image
+        | image_url: width: 1500
+        | image_tag: alt: 'Uploaded image'
+      }}
+    {%- else -%}
+      <div class="image-placeholder">Upload an image</div>
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Video and Image",
+  "settings": [
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Video File"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image",
+      "info": "Upload an image or select from your library."
+    },
+    {
+      "type": "select",
+      "id": "image_behavior",
+      "label": "Image Behavior",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "cover",
+          "label": "Cover"
+        },
+        {
+          "value": "contain",
+          "label": "Contain"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "image_width",
+      "options": [
+        {
+          "value": "small",
+          "label": "Small"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "large",
+          "label": "Large"
+        }
+      ],
+      "default": "medium",
+      "label": "Image Width"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video and Image"
+    }
+  ]
+}
+{% endschema %}
