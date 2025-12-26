@@ -34,7 +34,8 @@
           "type": "text",
           "settings": {
             "heading": "NEWSLETTER",
-            "subtext": "<p>Let's keep in touch!<br\/><br\/>Suscribe to our newsletter and receive 10% in your first purchase.</p>"
+            "subtext": "<p>Let's keep in touch!<br\/><br\/>Suscribe to our newsletter and<br\/>receive 10% in your first purchase.</p>",
+            "enable_newsletter": true
           }
         }
       },
@@ -45,12 +46,12 @@
       ],
       "settings": {
         "color_scheme": "scheme-2",
-        "newsletter_enable": true,
+        "newsletter_enable": false,
         "newsletter_heading": "",
         "enable_follow_on_shop": true,
-        "show_social": true,
-        "enable_country_selector": true,
-        "enable_language_selector": true,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
         "payment_enable": true,
         "show_policy": true,
         "margin_top": 0,

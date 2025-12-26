@@ -63,42 +63,6 @@
         "show_text_below": false
       }
     },
-    "image_with_text_creative_director": {
-      "type": "image-with-text",
-      "blocks": {
-        "heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "CREATIVE DIRECTOR: MARIA CAMILA PASCUAS",
-            "heading_size": "h2"
-          }
-        },
-        "text": {
-          "type": "text",
-          "settings": {
-            "text": "<p>María Camila Pascuas is the founder of Agata Maria, a brand that was born in 2020 as her graduation project at Universidad Javeriana de Cali. Amidst the pandemic, she transformed an academic assignment into an innovative fashion proposal that quickly gained recognition. From the very beginning, she saw Agata Maria potential as an international brand, capable of blending luxury, tradition, and art into unique pieces.</p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "heading",
-        "text"
-      ],
-      "settings": {
-        "image": "",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "content_layout": "no-overlap",
-        "color_scheme": "scheme-1",
-        "mobile_content_alignment": "left",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
@@ -263,52 +227,27 @@
         "padding_bottom": 36
       }
     },
-    "slideshow_pJTncP": {
-      "type": "slideshow",
-      "blocks": {
-        "slide_wLhjgP": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/IMG_5869.jpg",
-            "image_overlay_opacity": 0,
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "SHOP OUR STATEMENT JACKETS",
-            "link": "shopify://collections/outwear",
-            "button_style_secondary": false,
-            "show_text_box": false,
-            "box_align": "middle-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": ""
-          }
-        }
-      },
-      "block_order": [
-        "slide_wLhjgP"
-      ],
+    "instagram_gallery": {
+      "type": "instagram-gallery",
       "settings": {
-        "layout": "full_bleed",
-        "slide_height": "medium",
-        "slider_visual": "counter",
-        "auto_rotate": false,
-        "change_slides_speed": 5,
-        "image_behavior": "none",
-        "show_text_below": true,
-        "accessibility_info": "Presentación de diapositivas sobre tu marca"
+        "heading": "FOLLOW US @AGATA.MARIA",
+        "image_1": "instagram-1.png",
+        "image_2": "instagram-2.png",
+        "image_3": "instagram-3.png",
+        "image_4": "instagram-4.png",
+        "image_5": "",
+        "image_6": ""
       }
     }
   },
   "order": [
     "one_column_video_DMVH7E",
     "image_banner",
-    "image_with_text_creative_director",
     "featured_collection",
     "image_banner_story",
     "rich_text_x4Benn",
     "two_column_video_Yt7RqC",
     "collection_list_aVeDrP",
-    "slideshow_pJTncP"
+    "instagram_gallery"
   ]
 }

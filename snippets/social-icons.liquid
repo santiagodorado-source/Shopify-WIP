@@ -10,6 +10,16 @@
 {% endcomment %}
 
 <ul class="list-unstyled list-social{% if class %} {{ class}}{% endif %}" role="list">
+  {%- if settings.social_instagram_link != blank -%}
+    <li class="list-social__item">
+      <a href="{{ settings.social_instagram_link }}" class="link list-social__link">
+        <span class="svg-wrapper">
+          {{- 'icon-instagram.svg' | inline_asset_content -}}
+        </span>
+        <span class="visually-hidden">{{ 'general.social.links.instagram' | t }}</span>
+      </a>
+    </li>
+  {%- endif -%}
   {%- if settings.social_facebook_link != blank -%}
     <li class="list-social__item">
       <a href="{{ settings.social_facebook_link }}" class="link list-social__link">
@@ -20,13 +30,25 @@
       </a>
     </li>
   {%- endif -%}
-  {%- if settings.social_instagram_link != blank -%}
+  {%- if settings.social_linkedin_link != blank -%}
     <li class="list-social__item">
-      <a href="{{ settings.social_instagram_link }}" class="link list-social__link">
+      <a href="{{ settings.social_linkedin_link }}" class="link list-social__link">
         <span class="svg-wrapper">
-          {{- 'icon-instagram.svg' | inline_asset_content -}}
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+            focusable="false"
+            role="presentation"
+            class="icon icon-linkedin"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+          >
+            <path d="M19 0h-14a5 5 0 0 0 -5 5v14a5 5 0 0 0 5 5h14a5 5 0 0 0 5 -5v-14a5 5 0 0 0 -5 -5zM8 19h-3v-11h3v11zM6.5 6.732c-0.966 0 -1.75 -0.79 -1.75 -1.764s0.784 -1.764 1.75 -1.764 1.75 0.79 1.75 1.764 -0.783 1.764 -1.75 1.764zM20 19h-3v-5.604c0 -3.368 -4 -3.113 -4 0v5.604h-3v-11h3v1.765c1.396 -2.586 7 -2.777 7 2.476v6.759z" />
+          </svg>
         </span>
-        <span class="visually-hidden">{{ 'general.social.links.instagram' | t }}</span>
+        <span class="visually-hidden">LinkedIn</span>
       </a>
     </li>
   {%- endif -%}

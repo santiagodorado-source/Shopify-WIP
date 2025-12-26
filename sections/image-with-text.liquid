@@ -54,6 +54,15 @@
                 | image_url: width: 1500
                 | image_tag: sizes: sizes, widths: widths, fetchpriority: fetch_priority
               }}
+            {%- elsif section.settings.fallback_image_asset != blank -%}
+              <img
+                src="{{ section.settings.fallback_image_asset | asset_url }}"
+                alt="{{ section.settings.fallback_image_asset }}"
+                class="image-with-text__media image-with-text__media--{{ section.settings.height }} global-media-settings{% unless remove_color_classes %} gradient color-{{ section.settings.color_scheme }}{% else %} background-transparent{% endunless %}"
+                loading="lazy"
+                width="1500"
+                style="width: 100%; height: 100%; object-fit: cover;"
+              >
             {%- else -%}
               {{ 'detailed-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
             {%- endif -%}
@@ -119,6 +128,12 @@
       "type": "image_picker",
       "id": "image",
       "label": "t:sections.image-with-text.settings.image.label"
+    },
+    {
+      "type": "text",
+      "id": "fallback_image_asset",
+      "label": "Fallback Asset Name (e.g. 'about-us.png')",
+      "info": "Used if Image picker is empty. Must exist in Assets."
     },
     {
       "type": "select",

@@ -1,0 +1,278 @@
+{% comment %}
+  Instagram Gallery Section - Minimalist Editorial Aesthetic
+{% endcomment %}
+
+<style>
+  .instagram-gallery {
+    background-color: #FFFFFF;
+    padding: 6rem 0 4rem 0;
+    overflow: hidden;
+  }
+
+  .instagram-gallery__header {
+    text-align: center;
+    margin-bottom: 8rem;
+  }
+
+  .instagram-gallery__title {
+    font-size: 1.2rem;
+    letter-spacing: 0.3rem;
+    text-transform: uppercase;
+    font-weight: 400;
+    color: #000000;
+    margin: 0;
+  }
+
+  .instagram-gallery__container {
+    max-width: 130rem;
+    margin: 0 auto;
+    padding: 0 6rem;
+  }
+
+  .instagram-gallery__grid {
+    display: grid;
+    grid-template-columns: 14rem 5rem 28rem 6rem 38rem 6rem 22rem;
+    grid-template-rows: auto auto auto;
+    align-items: end;
+    justify-content: center;
+    position: relative;
+    min-height: 65rem;
+  }
+
+  .instagram-gallery__item {
+    position: relative;
+  }
+
+  .instagram-gallery__image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* Image 1: Far left - small vertical, cropped left edge */
+  .instagram-gallery__item--crop-left {
+    grid-column: 1;
+    grid-row: 2;
+    width: 14rem;
+    height: 40rem;
+    justify-self: start;
+  }
+
+  /* Image 2: Center-left - tall vertical */
+  .instagram-gallery__item--center-left {
+    grid-column: 3;
+    grid-row: 2 / 4;
+    width: 28rem;
+    height: 55rem;
+    align-self: end;
+  }
+
+  /* Image 3: Center - largest, with reflection */
+  .instagram-gallery__item--center {
+    grid-column: 5;
+    grid-row: 1 / 3;
+    width: 38rem;
+    height: 62rem;
+    align-self: start;
+  }
+
+  /* Image 4: Right - medium vertical */
+  .instagram-gallery__item--center-right {
+    grid-column: 7;
+    grid-row: 2;
+    width: 22rem;
+    height: 48rem;
+    align-self: end;
+  }
+
+  /* Hide unused items */
+  .instagram-gallery__item--bottom-right,
+  .instagram-gallery__item--crop-right {
+    display: none;
+  }
+
+  @media screen and (max-width: 1200px) {
+    .instagram-gallery__grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3rem;
+      min-height: auto;
+      justify-content: center;
+    }
+
+    .instagram-gallery__item {
+      width: calc(50% - 1.5rem) !important;
+      height: auto !important;
+    }
+
+    .instagram-gallery__item .instagram-gallery__image {
+      width: 100%;
+      height: auto !important;
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .instagram-gallery {
+      padding: 4rem 0;
+    }
+
+    .instagram-gallery__header {
+      margin-bottom: 3rem;
+    }
+
+    .instagram-gallery__title {
+      font-size: 1rem;
+      letter-spacing: 0.2rem;
+    }
+
+    .instagram-gallery__container {
+      padding: 0 2rem;
+    }
+
+    .instagram-gallery__grid {
+      gap: 2rem;
+    }
+
+    .instagram-gallery__item {
+      width: 100% !important;
+    }
+  }
+</style>
+
+<div class="instagram-gallery">
+  <div class="instagram-gallery__header">
+    <h2 class="instagram-gallery__title">
+      FOLLOW US <a href="https://www.instagram.com/agatamaria.co/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">@AGATA.MARIA</a>
+    </h2>
+  </div>
+
+  <div class="instagram-gallery__container">
+    <div class="instagram-gallery__grid">
+      {% if section.settings.image_1 != blank %}
+        <div class="instagram-gallery__item instagram-gallery__item--crop-left">
+          <img
+            src="{{ section.settings.image_1 | asset_img_url: '600x' }}"
+            alt="Instagram gallery image 1"
+            class="instagram-gallery__image"
+            loading="lazy"
+          >
+        </div>
+      {% endif %}
+
+      {% if section.settings.image_2 != blank %}
+        <div class="instagram-gallery__item instagram-gallery__item--center-left">
+          <img
+            src="{{ section.settings.image_2 | asset_img_url: '800x' }}"
+            alt="Instagram gallery image 2"
+            class="instagram-gallery__image"
+            loading="lazy"
+          >
+        </div>
+      {% endif %}
+
+      {% if section.settings.image_3 != blank %}
+        <div class="instagram-gallery__item instagram-gallery__item--center">
+          <img
+            src="{{ section.settings.image_3 | asset_img_url: '1000x' }}"
+            alt="Instagram gallery image 3"
+            class="instagram-gallery__image"
+            loading="lazy"
+          >
+        </div>
+      {% endif %}
+
+      {% if section.settings.image_4 != blank %}
+        <div class="instagram-gallery__item instagram-gallery__item--center-right">
+          <img
+            src="{{ section.settings.image_4 | asset_img_url: '800x' }}"
+            alt="Instagram gallery image 4"
+            class="instagram-gallery__image"
+            loading="lazy"
+          >
+        </div>
+      {% endif %}
+
+      {% if section.settings.image_5 != blank %}
+        <div class="instagram-gallery__item instagram-gallery__item--bottom-right">
+          <img
+            src="{{ section.settings.image_5 | asset_img_url: '700x' }}"
+            alt="Instagram gallery image 5"
+            class="instagram-gallery__image"
+            loading="lazy"
+          >
+        </div>
+      {% endif %}
+
+      {% if section.settings.image_6 != blank %}
+        <div class="instagram-gallery__item instagram-gallery__item--crop-right">
+          <img
+            src="{{ section.settings.image_6 | asset_img_url: '600x' }}"
+            alt="Instagram gallery image 6"
+            class="instagram-gallery__image"
+            loading="lazy"
+          >
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Instagram Gallery",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "FOLLOW US @AGATA.MARIA"
+    },
+    {
+      "type": "text",
+      "id": "image_1",
+      "label": "Image 1 Asset Name (Far Left - Cropped)",
+      "default": "instagram-1.png",
+      "info": "Enter asset filename (e.g. instagram-1.png)"
+    },
+    {
+      "type": "text",
+      "id": "image_2",
+      "label": "Image 2 Asset Name (Center-Left)",
+      "default": "instagram-2.png",
+      "info": "Enter asset filename"
+    },
+    {
+      "type": "text",
+      "id": "image_3",
+      "label": "Image 3 Asset Name (Center - Focal)",
+      "default": "instagram-3.png",
+      "info": "Enter asset filename"
+    },
+    {
+      "type": "text",
+      "id": "image_4",
+      "label": "Image 4 Asset Name (Center-Right Top)",
+      "default": "instagram-4.png",
+      "info": "Enter asset filename"
+    },
+    {
+      "type": "text",
+      "id": "image_5",
+      "label": "Image 5 Asset Name (Bottom-Right)",
+      "info": "Enter asset filename (optional)"
+    },
+    {
+      "type": "text",
+      "id": "image_6",
+      "label": "Image 6 Asset Name (Far Right - Cropped)",
+      "info": "Enter asset filename (optional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Instagram Gallery"
+    }
+  ]
+}
+{% endschema %}
