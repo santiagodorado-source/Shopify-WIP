@@ -27,6 +27,112 @@
   .video-wrapper {
     height: 100%;
   }
+
+  /* Text Overlay Styles */
+  .video-text-overlay {
+    position: absolute;
+    bottom: 4rem;
+    left: 4rem;
+    z-index: 10;
+    max-width: 55rem;
+    color: #FFFFFF;
+  }
+
+  .video-overlay__title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: var(--font-heading-family);
+    color: #FFFFFF;
+    margin: 0 0 1rem 0;
+    line-height: 1.1;
+    letter-spacing: 0.05em;
+  }
+
+  .video-overlay__subtitle {
+    font-size: 2.2rem;
+    font-family: var(--font-heading-family);
+    font-style: italic;
+    color: #FFFFFF;
+    margin: 0 0 2rem 0;
+    font-weight: 400;
+  }
+
+  .video-overlay__description {
+    font-size: 1.4rem;
+    font-family: var(--font-body-family);
+    color: #FFFFFF;
+    line-height: 1.6;
+    margin: 0 0 2.5rem 0;
+    font-weight: 300;
+  }
+
+  .video-overlay__button {
+    display: inline-block;
+    padding: 1.2rem 3rem;
+    background-color: transparent;
+    border: 2px solid #FFFFFF;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-family: var(--font-body-family);
+  }
+
+  .video-overlay__button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+  }
+
+  @media screen and (max-width: 989px) {
+    .video-text-overlay {
+      bottom: 3rem;
+      left: 3rem;
+      max-width: 45rem;
+    }
+
+    .video-overlay__title {
+      font-size: 2.8rem;
+    }
+
+    .video-overlay__subtitle {
+      font-size: 1.8rem;
+    }
+
+    .video-overlay__description {
+      font-size: 1.3rem;
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .video-text-overlay {
+      bottom: 2rem;
+      left: 2rem;
+      right: 2rem;
+      max-width: none;
+    }
+
+    .video-overlay__title {
+      font-size: 2.2rem;
+    }
+
+    .video-overlay__subtitle {
+      font-size: 1.5rem;
+    }
+
+    .video-overlay__description {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .video-overlay__button {
+      padding: 1rem 2.5rem;
+      font-size: 1.2rem;
+    }
+  }
 {%- endstyle -%}
 
 <section class="video-image-section single-video-section">
@@ -39,6 +145,16 @@
       {%- else -%}
         <div class="image-placeholder">Upload a video</div>
       {%- endif -%}
+    
+    <!-- Text Overlay -->
+    <div class="video-text-overlay">
+      <h1 class="video-overlay__title">SOLSTICIO DE INVIERNO</h1>
+      <p class="video-overlay__subtitle">High Summer Collection</p>
+      <p class="video-overlay__description">
+        Ágata María redefines artisanal luxury, blending centuries-old Colombian craftsmanship with avant-garde design. Each piece is a tribute to tradition, meticulously crafted by master artisans.
+      </p>
+      <a href="/collections/all" class="video-overlay__button">SHOP NOW</a>
+    </div>
   </div>
 </section>
 {% schema %}
